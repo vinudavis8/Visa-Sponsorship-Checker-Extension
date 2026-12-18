@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "UK Sponsorship Checker",
+  "version": "1.0",
+  "description": "Check whether a company is on the UK Home Office register of licensed sponsors.",
+  "permissions": ["contextMenus"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "UK Sponsorship Checker",
+    "default_popup": "popup.html"
+  }
+}

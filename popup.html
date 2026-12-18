@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>UK Sponsorship Checker</title>
+  <style>
+    body { font-family: "Segoe UI", sans-serif; width: 420px; min-height: 200px; margin: 0; padding: 14px; background: #F4F7FB; }
+    h2 { margin: 0 0 10px; color: #1E3A5F; font-size: 18px; }
+    h3 { color: #1E3A5F; margin: 14px 0 4px; font-size: 16px; }
+    .row { display: flex; gap: 6px; }
+    input { flex: 1; padding: 7px; border: 1px solid #C5D0DE; border-radius: 6px; font-size: 14px; }
+    button { padding: 7px 14px; border: none; border-radius: 6px; background: #1E3A5F; color: #fff; cursor: pointer; font-size: 14px; }
+    button:hover { background: #2B5285; }
+    .card { background: #fff; border: 1px solid #DCE4EE; border-radius: 8px; padding: 12px; margin-top: 10px; }
+    .name { font-weight: bold; color: #1E3A5F; font-size: 15px; }
+    .detail { color: #5A697D; font-size: 13px; margin-top: 5px; }
+    .msg { color: #B45309; margin-top: 12px; font-size: 14px; }
+    .note { color: #5A697D; margin-top: 8px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h2>UK Sponsorship Checker</h2>
+  <div class="row">
+    <input id="q" placeholder="Enter company name" autofocus>
+    <button id="go">Search</button>
+  </div>
+  <div id="results"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
